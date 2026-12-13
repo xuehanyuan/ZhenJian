@@ -2,6 +2,7 @@
 <h1 align="center">帧间 · ZhenJian</h1>
 <p align="center">在 Mac 上一起浏览照片、整理相簿、接着看上次的视频。</p>
 <p align="center">macOS 13+ · Apple Silicon 与 Intel · MIT</p>
+<p align="center"><a href="https://github.com/xuehanyuan/ZhenJian/releases">下载 macOS 通用版</a> · <a href="https://github.com/xuehanyuan/ZhenJian">查看源码</a></p>
 
 ![帧间媒体库，照片和视频按网格混合排列](docs/library.jpg)
 
@@ -36,7 +37,7 @@ npm run build
 open Build/帧间.app
 ```
 
-首次构建会从 VideoLAN 下载 VLCKit 3.7.3 并校验 SHA-256，缓存保存在 `Build/`。本地构建使用临时签名，未经 Apple 公证。应用使用 Swift 和 AppKit 管理窗口与播放，内嵌 WebKit 呈现 React 界面，Rust 静态库提供播放逻辑。实际可播放的格式取决于文件编码和系统支持。
+首次构建会从 VideoLAN 下载 VLCKit 3.7.3 并校验 SHA-256，缓存保存在 `Build/`。GitHub Releases 提供 Apple Silicon 与 Intel 通用版应用压缩包。应用采用临时签名，未经 Apple 公证，首次打开时 macOS 可能需要你在系统设置中允许打开。应用使用 Swift 和 AppKit 管理窗口与播放，内嵌 WebKit 呈现 React 界面，Rust 静态库提供播放逻辑。实际可播放的格式取决于文件编码和系统支持。
 
 ## 运行测试
 
